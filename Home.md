@@ -23,10 +23,10 @@ Yazmin Padilla-Alvarez, Zixin Huang, Tina Wu, Yung Cheng
 ### Task Status
  "Done" = ✅, "In process" = ⚠️, "Not Started" = ⛔️ 
 
-  Read "xyz" article |  Yazmin 
+  Create Team Github and Wiki by 05/05 |  Yazmin ✅
 -- | --
- 05/0/2023 | xyz
- 05/0/2023  | xyz 
- 05/0/2023  | xyz 
- 05/0/2023  | xyz 
- 05/0/2023  |  xyz
+ Read XYZ article by 00/00 | xyz ⛔️
+ abc  | xyz 
+ abc  | xyz 
+ abc  | xyz 
+ abc  |  xyz
