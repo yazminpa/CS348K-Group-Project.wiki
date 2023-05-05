@@ -7,13 +7,13 @@ Yazmin Padilla-Alvarez, Zixin Huang, Tina Wu, Yung Cheng
 # Project Plan
 <google-sheets-html-origin style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
 
-  May 5th|  finish xyz
+  05/05/2023 |  Team meeting on zoom to create project plan/ divide tasks
 -- | --
- May8th | Yazmin starts xyz 
-  |  
-  |  
-  |  
-  |  
+ 05/0/2023 | xyz
+ 05/0/2023  | xyz 
+ 05/0/2023  | xyz 
+ 05/0/2023  | xyz 
+ 05/0/2023  |  xyz
 
 
 </google-sheets-html-origin>
