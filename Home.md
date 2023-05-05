@@ -20,6 +20,9 @@ Yazmin Padilla-Alvarez, Zixin Huang, Tina Wu, Yung Cheng
 
 # Tasks
 
+### Task Status
+ "Done" = ✅, "In process" = ⚠️, "Not Started" = ⛔️ 
+
   Read "xyz" article |  Yazmin 
 -- | --
  05/0/2023 | xyz
