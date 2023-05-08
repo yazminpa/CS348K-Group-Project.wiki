@@ -45,7 +45,7 @@ Disclaimer: I have a Macbook, not sure if any of the steps would change for wind
 
   Create Team Github and Wiki by 05/05 |  Yazmin ✅
 -- | --
- Read XYZ article by 00/00 | xyz ⛔️
+Segmentation Algorithm by 07/05| Alisa ✅
  abc  | xyz 
  abc  | xyz 
  abc  | xyz 
