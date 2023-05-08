@@ -29,7 +29,7 @@ Disclaimer: I have a Macbook, not sure if any of the steps would change for wind
 
   05/05/2023 |  Team meeting on zoom to create project plan/ divide tasks 
 -- | --
- 05/0/2023 | xyz
+ 05/08/2023 | We can input an image/ do segmentation. UI started.
  05/0/2023  | xyz 
  05/0/2023  | xyz 
  05/0/2023  | xyz 
