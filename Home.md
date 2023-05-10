@@ -19,7 +19,7 @@ Disclaimer: I have a Macbook, not sure if any of the steps would change for wind
 * Navigate to the folder containing the HTML file.
 * Run the command:   python -m SimpleHTTPServer
 * You will see a log with where you can access the page Serving HTTP on 0.0.0.0 port 8000 (open page on your browser)
-* For Python3 : Python3 -m http.server 900 or python3 -m http.server
+* For Python3 : python3 -m http.server 900 or python3 -m http.server
 
 
 ***
