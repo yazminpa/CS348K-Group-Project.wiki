@@ -43,7 +43,7 @@ Disclaimer: I have a Macbook, not sure if any of the steps would change for wind
 
   Tasks |  Assignee
 -- | --
-Create Team Github and Wiki by 05/05 |  Yazmin ✅
+Create Team Github and Wiki by 05/05 | Yazmin ✅
 Segmentation Algorithm by 07/05| Alisa ✅
 Upload and display image functionality by 14/05  | Alisa ✅
  abc  | xyz 
