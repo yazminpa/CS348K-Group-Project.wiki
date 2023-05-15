@@ -17,9 +17,9 @@ Disclaimer: I have a Macbook, not sure if any of the steps would change for wind
 * Install Required Packages (if missing) Python, Pip , Flask, Numpy 
 * Open the terminal on your system.
 * Navigate to the folder containing the HTML file.
-* Run the command:   python -m SimpleHTTPServer
-* You will see a log with where you can access the page Serving HTTP on 0.0.0.0 port 8000 (open page on your browser)
-* For Python3 : python3 -m http.server 900 or python3 -m http.server
+* Run the Flask application by executing python app.py in the terminal.
+* Access the application in your browser at http://localhost:5000 to see the upload form.
+
 
 
 ***
